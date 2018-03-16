@@ -121,10 +121,11 @@
 * String.indexOf() : 호출한 문자열에서 지정된 값의 처음 발견 된 위치의 위치를 반환함.
   ```html
   <script>
+  // str 함수
   var str = "Hello world, welcome to the universe.";
   var n = str.indexOf("welcome");
   
-  console.log(n);
+  console.log(n); // 13 공백 포함 앞에서 13번 뒤에 위치함
   </script>
   ```
 
