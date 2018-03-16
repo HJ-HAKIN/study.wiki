@@ -130,7 +130,7 @@
   ```
 
 ## Object.prototype
-* Object.hasOwnProperty() : 이 메서드를 호출한 객체에 인자로 넘긴 문자열 이름의 프로퍼티나 메서드가 있는지 체크함.
+* Object.hasOwnProperty() : 호출한 객체에 인자로 넘긴 문자열 이름의 프로퍼티나 메서드가 있는지 체크함.
   ```html
   <script>
   // Person() 생성자 함수
