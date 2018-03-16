@@ -145,8 +145,8 @@
   
   // 프로토타입 체이닝
   console.log(foo.hasOwnProperty('name')); // true
-	console.log(foo.hasOwnProperty('hobby')); // true
-	console.log(foo.hasOwnProperty('gender')); // false
+  console.log(foo.hasOwnProperty('hobby')); // true
+  console.log(foo.hasOwnProperty('gender')); // false
   
   // Person.prototype 객체 출력
   console.dir(Person.prototype);
