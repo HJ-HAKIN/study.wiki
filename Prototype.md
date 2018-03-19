@@ -105,7 +105,7 @@
 
 ## String.prototype
 [JavaScript String Reference](https://www.w3schools.com/jsref/jsref_obj_string.asp)
-* String.replace() : 문자열에 지정된 값 또는 정규 표현식을 검색하고 지정된 값이 대체되는 새 문자열을 반환함.
+* String.replace() : 문자열에 지정된 값 또는 정규 표현식을 검색하고 지정된 값이 대체되는 새 문자열을 반환함. - 버튼 필요
   ```html
   <script>
   
@@ -114,39 +114,49 @@
 * String.slice() : 문자열의 일부를 추출하여 새 문자열을 반환함.
   ```html
   <script>
-  
+  var str = 'Hello world!'; 
+  var res = str.slice(1, 5);
+  console.log(res);
   </script>
   ```
 * String.split() : 문자열을 부분 문자열의 배열로 나눔.
   ```html
   <script>
-  
+  var str = 'How are you doing today?';
+  var res = str.split(' ');
+  console.log(res);
   </script>
   ```
 * String.search() : 문자열에 지정된 값 또는 정규 표현식을 검색하고 일치 항목의 위치를 반환함.
   ```html
   <script>
-  
+  var str = 'Visit W3Schools!'; 
+  var n = str.search('W3Schools');
+  console.log(n);
   </script>
   ```
 * String.match() : 문자열에서 정규식과 일치하는 항목을 검색하고 일치 항목을 반환함.
   ```html
   <script>
-  
+  var str = 'The rain in SPAIN stays mainly in the plain';
+  var res = str.match(/ain/g);
+  console.log(res);
   </script>
   ```
 * String.trim() : 문자열의 양쪽 끝에서 공백을 제거함.
   ```html
   <script>
-  
+  var str = '       Hello World!       ';
+  var res = str.trim();
+  console.log(res);
   </script>
   ```
 * String.indexOf() : 호출한 문자열에서 지정된 값의 처음 발견 된 위치의 위치를 반환함. 해당되는 값이 없으면 -1이 출력됨.
   ```html
   <script>
   // str 함수
-  var str = "Hello world, welcome to the universe.";
-  var n = str.indexOf("welcome");
+  var str = 'Hello world, welcome to the universe.';
+  var n = str.indexOf('welcome');
   
   console.log(n); // 13 앞에서 13번째에 위치함(0부터 시작/공백 포함)
   </script>
