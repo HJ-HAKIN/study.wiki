@@ -18,7 +18,7 @@
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
   var refruits = fruits.reverse();
-  console.log(refruits);
+  console.log(refruits); // Mango, Apple, Orange, Banana
   </script>
   ```
 * Array.sort() : 배열 요소를 정렬함.(숫자/알파벳 순)
@@ -26,7 +26,7 @@
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
   var sortfruits = fruits.sort();
-  console.log(sortfruits);
+  console.log(sortfruits); // Apple, Banana, Mango, Orange
   </script>
   ```
 * Array.concat() : 둘 이상의 배열을 조인하고 조인 된 배열의 복사본을 반환함.
@@ -35,7 +35,7 @@
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
   var people = ['John', 'Andy', 'Tom'];
   var fruitspeople = fruits.concat(people);
-  console.log(fruitspeople);
+  console.log(fruitspeople); // Banana, Orange, Apple, Mango, John, Andy, Tom
   </script>
   ```
 * Array.slice() : 배열의 일부를 선택하고 새 배열을 반환함.(시작 위치 다음, 마지막 위치)
@@ -43,23 +43,23 @@
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango', 'Lemon', 'Kiwi'];
   var taste = fruits.slice(1, 4);
-  console.log(taste);
+  console.log(taste); // Orange, Apple, Mango
   </script>
   ```
-* Array.splice() : 배열에서 요소를 추가/제거함. - 버튼 필요
+* Array.splice() : 배열에서 요소를 추가/제거함.
   ```html
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
-  var addfruits = fruits.splice(2, 0, 'Lemon', 'Kiwi');
-  console.log(addfruits);
+  fruits.splice(2, 0, 'Lemon', 'Kiwi'); // 2번째 이후의 자리에 반복하여 추가
+  fruits.splice(2, 1, 'Lemon', 'Kiwi'); // 2번째 이후의 자리에 반복하여 마지막 1개를 추가
+  fruits.splice(2, 2, 'Lemon', 'Kiwi'); // 2번째 이후의 자리에 반복하여 제거
   </script>
   ```
-* Array.push() : 새로운 요소를 배열의 끝에 추가하고 새로운 길이를 반환함. - 버튼 필요
+* Array.push() : 새로운 요소를 배열의 끝에 추가하고 새로운 길이를 반환함.
   ```html
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
-  var addfruits2 = fruits.push('Kiwi');
-  console.log(addfruits2);
+  fruits.push('Kiwi'); // 배열 끝에 Kiwi를 추가(반복)
   </script>
   ```
 * Array.pop() : 배열의 마지막 요소를 제거하고 그 요소를 반환함.
@@ -67,7 +67,7 @@
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
   var lastfruits = fruits.pop();
-  console.log(lastfruits);
+  console.log(lastfruits); // Mango
   </script>
   ```
 * Array.shift() : 배열의 첫 번째 요소를 제거하고 그 요소를 반환함.
@@ -75,23 +75,22 @@
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
   var firstfruits = fruits.shift();
-  console.log(firstfruits);
+  console.log(firstfruits); // Banana
   </script>
   ```
-* Array.unshift() : 새로운 요소를 배열의 처음에 추가하고 새로운 길이를 반환함. - 버튼 필요
+* Array.unshift() : 새로운 요소를 배열의 처음에 추가하고 새로운 길이를 반환함.
   ```html
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
-  var addfruits3 = fruits.unshift('Lemon', 'Pineapple');
-  console.log(addfruits3);
+  fruits.unshift('Lemon', 'Pineapple'); // 배열의 맨 앞에 지정 요소를 추가
   </script>
   ```
-* Array.toString() : 배열을 캐릭터 라인으로 변환 해, 결과를 돌려줌.
+* Array.toString() : 배열을 캐릭터 라인으로 변환하여, 결과를 돌려줌.
   ```html
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
   var arrayfruits = fruits.toString();
-  console.log(arrayfruits);
+  console.log(arrayfruits); // Banana, Orange, Apple, Mango
   </script>
   ```
 * Array.indexOf() : 배열의 요소를 검색해 그 위치를 돌려줌.
@@ -99,16 +98,17 @@
   <script>
   var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
   var pickfruits = fruits.indexOf('Orange');
-  console.log(pickfruits);
+  console.log(pickfruits); // 1 (1번째 위치, 0부터 시작)
   </script>
   ```
 
 ## String.prototype
 [JavaScript String Reference](https://www.w3schools.com/jsref/jsref_obj_string.asp)
-* String.replace() : 문자열에 지정된 값 또는 정규 표현식을 검색하고 지정된 값이 대체되는 새 문자열을 반환함. - 버튼 필요
+* String.replace() : 문자열에 지정된 값 또는 정규 표현식을 검색하고 지정된 값이 대체되는 새 문자열을 반환함.
   ```html
   <script>
-  
+  var str = document.getElementById('demo').innerHTML; 
+  var res = str.replace('Microsoft', 'W3Schools'); // 문자열 Microsoft를 W3Schools으로 변환
   </script>
   ```
 * String.slice() : 문자열의 일부를 추출하여 새 문자열을 반환함.
