@@ -16,67 +16,90 @@
 * Array.reverse() : 배열의 요소 순서를 반대로 바꿈.
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var refruits = fruits.reverse();
+  console.log(refruits);
   </script>
   ```
-* Array.sort() : 배열 요소를 정렬함.
+* Array.sort() : 배열 요소를 정렬함.(숫자/알파벳 순)
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var sortfruits = fruits.sort();
+  console.log(sortfruits);
   </script>
   ```
 * Array.concat() : 둘 이상의 배열을 조인하고 조인 된 배열의 복사본을 반환함.
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var people = ['John', 'Andy', 'Tom'];
+  var fruitspeople = fruits.concat(people);
+  console.log(fruitspeople);
   </script>
   ```
-* Array.slice() : 배열의 일부를 선택하고 새 배열을 반환함.
+* Array.slice() : 배열의 일부를 선택하고 새 배열을 반환함.(시작 위치 다음, 마지막 위치)
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango', 'Lemon', 'Kiwi'];
+  var taste = fruits.slice(1, 4);
+  console.log(taste);
   </script>
   ```
-* Array.splice() : 배열에서 요소를 추가/제거함.
+* Array.splice() : 배열에서 요소를 추가/제거함. - 버튼 필요
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var addfruits = fruits.splice(2, 0, 'Lemon', 'Kiwi');
+  console.log(addfruits);
   </script>
   ```
-* Array.push() : 새로운 요소를 배열의 끝에 추가하고 새로운 길이를 반환함.
+* Array.push() : 새로운 요소를 배열의 끝에 추가하고 새로운 길이를 반환함. - 버튼 필요
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var addfruits2 = fruits.push('Kiwi');
+  console.log(addfruits2);
   </script>
   ```
 * Array.pop() : 배열의 마지막 요소를 제거하고 그 요소를 반환함.
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var lastfruits = fruits.pop();
+  console.log(lastfruits);
   </script>
   ```
 * Array.shift() : 배열의 첫 번째 요소를 제거하고 그 요소를 반환함.
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var firstfruits = fruits.shift();
+  console.log(firstfruits);
   </script>
   ```
-* Array.unshift() : 새로운 요소를 배열의 처음에 추가하고 새로운 길이를 반환함.
+* Array.unshift() : 새로운 요소를 배열의 처음에 추가하고 새로운 길이를 반환함. - 버튼 필요
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var addfruits3 = fruits.unshift('Lemon', 'Pineapple');
+  console.log(addfruits3);
   </script>
   ```
 * Array.toString() : 배열을 캐릭터 라인으로 변환 해, 결과를 돌려줌.
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var arrayfruits = fruits.toString();
+  console.log(arrayfruits);
   </script>
   ```
 * Array.indexOf() : 배열의 요소를 검색해 그 위치를 돌려줌.
   ```html
   <script>
-  
+  var fruits = ['Banana', 'Orange', 'Apple', 'Mango'];
+  var pickfruits = fruits.indexOf('Orange');
+  console.log(pickfruits);
   </script>
   ```
 
