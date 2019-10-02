@@ -2,7 +2,7 @@
 
 ## Array.prototype
 [JavaScript Array Reference](https://www.w3schools.com/jsref/jsref_obj_array.asp)
-* Array.join() : 배열의 모든 요소를 연결해 하나의 문자열로 만듬.
+* Array.join() : 배열의 모든 요소를 연결해 하나의 문자열로 만듦.
   ```html
   <script>
   var a = ['바람', '비', '불'];
